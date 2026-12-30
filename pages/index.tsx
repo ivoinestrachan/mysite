@@ -18,7 +18,7 @@ const Home: NextPage<HomeProps> = ({ writings }) => {
         <title>Ivoine Strachan</title>
         <link rel="icon" href="/favicon.ico" />
         <link rel="canonical" href="https://ivoine.dev" />
-        <meta name="description" content="21-year-old technologist from The Bahamas specializing in software and hardware. Former Roblox intern at age 16. Building The Farming Company — autonomous robots that pull weeds without chemicals and bring farmland back to life." />
+        <meta name="description" content="21-year-old technologist from The Bahamas specializing in software and hardware. Former Roblox intern at age 16. Building Azoth Farms — autonomous robots that pull weeds without chemicals and bring farmland back to life." />
 
         {/* Schema.org Person Markup for Google Knowledge Panel */}
         <script
@@ -122,7 +122,7 @@ const Home: NextPage<HomeProps> = ({ writings }) => {
             now
           </div>
           <p className="font-mono text-[15px] leading-relaxed text-gray-800">
-            Building <a href="https://thefarmco.xyz" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-500 transition-colors">The Farming Company</a>. Autonomous robots that pull weeds without
+            Building <a href="https://azothfarms.com" target="_blank" rel="noopener noreferrer" className="underline hover:text-gray-500 transition-colors">Azoth Farms</a>. Autonomous robots that pull weeds without
             chemicals and bring farmland back to life.
           </p>
         </div>
